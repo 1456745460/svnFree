@@ -65,7 +65,10 @@ jobs:
           set -euo pipefail
           mkdir -p artifacts
           find "src-tauri/target/${{ matrix.target }}/release/bundle/dmg" -maxdepth 1 -name '*.dmg' -print0 \
-            | xargs -0 -I{} cp {} artifacts/
+            | while IFS= read -r -d '' f; do
+                name="$(basename "$f" | tr ' ' '-')"
+                cp "$f" "artifacts/$name"
+              done
           ls -lh artifacts
           cd artifacts
           shasum -a 256 *.dmg > SHA256SUMS-${{ matrix.arch }}.txt

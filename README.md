@@ -102,8 +102,8 @@ SVN Free 是一个面向 macOS 的 SVN 图形客户端。它把常用的版本�
 ## 📦 安装使用
 
 1. 前往 [Releases](https://github.com/1456745460/svnFree/releases) 下载对应的 `.dmg`
-   - Apple Silicon（M 系列）：`*_aarch64.dmg`
-   - Intel 芯片：`*_x64.dmg`
+   - Apple Silicon（M 系列）：`SVN-Free_*_aarch64.dmg`
+   - Intel 芯片：`SVN-Free_*_x64.dmg`
 2. 打开 DMG，将 **SVN Free.app** 拖入「应用程序」
 3. 首次打开若提示未签名，请在「系统设置 → 隐私与安全性」中点击「仍要打开」
 
